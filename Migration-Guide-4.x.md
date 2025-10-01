@@ -1,3 +1,3 @@
 Table of Contents
 
-Quarkus version:
+Quarkus version: 3.27 LTS
