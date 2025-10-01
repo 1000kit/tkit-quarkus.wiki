@@ -6,12 +6,17 @@
 
 ### Current version
 
-- [3.x](https://github.com/1000kit/tkit-quarkus/wiki/Migration-Guide-3.x)
+- [4.x](https://github.com/1000kit/tkit-quarkus/wiki/Migration-Guide-4.x)
 
 ---
 
 ### Next version in `main`
 
-- [4.x](https://github.com/1000kit/tkit-quarkus/wiki/Migration-Guide-4.x)
+- [5.x](https://github.com/1000kit/tkit-quarkus/wiki/Migration-Guide-5.x)
 
 ---
+
+### Deprecated version
+
+- [3.x](https://github.com/1000kit/tkit-quarkus/wiki/Migration-Guide-3.x)
+
